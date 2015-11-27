@@ -1,0 +1,1 @@
+This source code is the one produced in the blog post https://clouddevelop.wordpress.com/2015/03/17/node-js-in-docker-container-made-easy/.
